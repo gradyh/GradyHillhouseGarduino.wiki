@@ -15,7 +15,8 @@ I'm about as novice as they come as an electrical hobbyist, not to mention as a 
 The following list covers the majority of the parts I used in the build. Depending on the plumbing and enclosures you use, you'll need to season to taste. I've linked to the actual parts I used, when applicable.
 
 1. Arduino Uno
-2. [9V Power Supply](http://www.adafruit.com/products/63)
+2. [SD Card Shield](https://www.adafruit.com/product/1141)
+3. [9V Power Supply](http://www.adafruit.com/products/63)
 3. [Solenoid Valve](http://www.adafruit.com/products/997)
 3. [DHT22 Digital Temperature and Humidity Sensor](http://www.adafruit.com/products/385)
 4. [CdS Photoresistor](http://www.adafruit.com/products/161)
