@@ -6,7 +6,7 @@ For a brief (and hopefully funny) introduction to this project, please watch the
 <a href="https://youtu.be/O_Q1WKCtWiA" target="_blank"><img src="http://img.youtube.com/vi/O_Q1WKCtWiA/0.jpg" 
 alt="Garden Controller Introduction Video" width="480" height="360" border="10" /></a>
 
-I'm about as novice as they come as an electrical hobbyist, not to mention as a gardener, but lots of people have asked me to document this project in "replicable" detail, so this is that. I am open to constructive criticism, but consider checking the comments in the following Reddit threads because it may have already been said:
+I'm about as novice as they come as an electrical hobbyist, not to mention as a gardener, but lots of people have asked me to document this project in "replicable" detail, so this is that. I am open to constructive criticism, and feel free to join the conversations in the following Reddit threads:
 * [This project on /r/DIY](http://www.reddit.com/r/DIY/comments/316rjl/i_made_an_automatic_garden_controller_and_data/)
 * [This project on /r/Gardening](http://www.reddit.com/r/gardening/comments/316rp4/combining_hobbies_automatic_garden_controller_and/)
 * [This project on /r/Arduino](http://www.reddit.com/r/arduino/comments/316uj7/another_garden_controller_but_this_time_with_cool/)
