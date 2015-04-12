@@ -1,0 +1,35 @@
+# Introduction
+Gardening in the modern age means making things more complicated and arduous, with electrons, bits, and bytes. Behold: the garduino. My brother got me an arduino microcontroller board for Christmas, which to me was a solution looking for a problem. I finally found the problem: fresh herbs are expensive at the grocery store. But apparently not as expensive as adding a bunch of sensors and electronics to your garden.
+
+For a brief (and hopefully funny) introduction to this project, please watch the YouTube video by clicking the image below.
+
+<a href="https://youtu.be/O_Q1WKCtWiA" target="_blank"><img src="http://img.youtube.com/vi/O_Q1WKCtWiA/0.jpg" 
+alt="Garden Controller Introduction Video" width="480" height="360" border="10" /></a>
+
+I'm about as novice as they come as an electrical hobbyist, not to mention as a gardener, but lots of people have asked me to document this project in "replicable" detail, so this is that. I am open to constructive criticism, but consider checking the comments in the following Reddit threads because it may have already been said:
+* This project on /r/DIY
+* This project on /r/Gardening
+* This project on /r/Arduino
+
+# Parts List
+The following list covers the majority of the parts I used in the build. Depending on the plumbing and enclosures you use, you'll need to season to taste. I've linked to the actual parts I used, when applicable.
+
+1. Arduino Uno
+2. [9V Power Supply](http://www.adafruit.com/products/63)
+3. [Solenoid Valve](http://www.adafruit.com/products/997)
+3. [DHT22 Digital Temperature and Humidity Sensor](http://www.adafruit.com/products/385)
+4. [CdS Photoresistor](http://www.adafruit.com/products/161)
+
+# Wiring Diagram
+[Placeholder]
+
+Combining microcontrollers and gardening is a really popular idea. I think that’s because gardens have very simple inputs and outputs that are easy to wrap your head around. I guess people (myself included) see a notoriously simple and relaxed hobby and can’t help but feel compelled to overcomplicate it. But just about anyone can connect the dots between "Garden needs water" and "I am not a responsible human being who is capable of remembering to water a garden every day" and realize, "Hey, I can use technology to overcome my personal shortcomings," and more than that, "I can bend technology to my will and that will feel good to my ego and my sense of self-worth." After all, no one’s hobby is to buy an irrigation controller off the shelf of a hardware store. Thanks for watching, and let me know what you think.
+
+A few technical details below... If there's anything I didn't address, feel free to shoot me a question in the comments.
+
+Moisture sensors that measure the resistance or conductivity across the soil matrix between two contacts are essentially junk. First of all, resistance is not a very good indicator of moisture content, because it is highly dependent on a number of factors which might vary from garden to garden including soil ph, dissolved solids in the water, and temperature. Second, most of them are of poor quality with contacts that easily corrode. For the most part you'd be lucky to get one to last through an entire season. Capacitive sensors are generally more accurate because they are just measuring the change in dialetric properties of the soil which is less sensitive to other environmental factors. They also don't require any exposed conductive surfaces which means they can last a bit longer in the harsh environment of your backyard. My soil moisture sensor (and soil temperature sensor) came from http://www.vegetronix.com.
+
+The arudino’s analog inputs read voltage, so to use a resistive sensor (like the photoresistor I used to measure sunlight), you have to set up a voltage divider. This is just a really simple circuit which divides the voltage drop between your sensor and a known resistor. You know the current is the same for both, so you can calculate the resistance of your sensor using ohm’s law. The only problem here is that a photoresistor’s relationship to illuminance is log-log, that is to say it spans several orders of magnitude. So if you use a big resistor (5k - 10k ohm) in your voltage divider, your sensor will be sensitive to low light levels, but you won’t be able to tell the difference between a sunny day and an overcast one. Since this thing’s going outside, I used a 100 ohm resistor, which should hopefully give me good differentiation between levels of brightness in the daylight.
+
+Music from incompotech.com
+
