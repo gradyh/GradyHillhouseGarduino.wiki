@@ -6,7 +6,7 @@ For a brief (and hopefully funny) introduction to this project, please watch the
 <a href="https://youtu.be/O_Q1WKCtWiA" target="_blank"><img src="http://img.youtube.com/vi/O_Q1WKCtWiA/0.jpg" 
 alt="Garden Controller Introduction Video" width="480" height="360" border="10" /></a>
 
-I'm about as novice as they come as an electrical hobbyist, not to mention as a gardener, but lots of people have asked me to document this project in "replicable" detail, so this is that. I am open to constructive criticism, and feel free to join the conversations in the following Reddit threads:
+I'm about as novice as they come as an electrical hobbyist, not to mention as a gardener, but lots of people have asked me to document this project in "replicable" detail, so this is that. I am open to constructive criticism, but go easy on my because just about everything in this project was a first for me. Also, feel free to join the conversations in the following Reddit threads:
 * [This project on /r/DIY](http://www.reddit.com/r/DIY/comments/316rjl/i_made_an_automatic_garden_controller_and_data/)
 * [This project on /r/Gardening](http://www.reddit.com/r/gardening/comments/316rp4/combining_hobbies_automatic_garden_controller_and/)
 * [This project on /r/Arduino](http://www.reddit.com/r/arduino/comments/316uj7/another_garden_controller_but_this_time_with_cool/)
@@ -24,6 +24,9 @@ The following list covers the majority of the parts I used in the build. Dependi
 # Wiring Diagram
 [Placeholder]
 
+#Key Considerations
+* Consider mounting the solenoid directly on the hose bib.
+
 Combining microcontrollers and gardening is a really popular idea. I think that’s because gardens have very simple inputs and outputs that are easy to wrap your head around. I guess people (myself included) see a notoriously simple and relaxed hobby and can’t help but feel compelled to overcomplicate it. But just about anyone can connect the dots between "Garden needs water" and "I am not a responsible human being who is capable of remembering to water a garden every day" and realize, "Hey, I can use technology to overcome my personal shortcomings," and more than that, "I can bend technology to my will and that will feel good to my ego and my sense of self-worth." After all, no one’s hobby is to buy an irrigation controller off the shelf of a hardware store. Thanks for watching, and let me know what you think.
 
 A few technical details below... If there's anything I didn't address, feel free to shoot me a question in the comments.
@@ -32,5 +35,4 @@ Moisture sensors that measure the resistance or conductivity across the soil mat
 
 The arudino’s analog inputs read voltage, so to use a resistive sensor (like the photoresistor I used to measure sunlight), you have to set up a voltage divider. This is just a really simple circuit which divides the voltage drop between your sensor and a known resistor. You know the current is the same for both, so you can calculate the resistance of your sensor using ohm’s law. The only problem here is that a photoresistor’s relationship to illuminance is log-log, that is to say it spans several orders of magnitude. So if you use a big resistor (5k - 10k ohm) in your voltage divider, your sensor will be sensitive to low light levels, but you won’t be able to tell the difference between a sunny day and an overcast one. Since this thing’s going outside, I used a 100 ohm resistor, which should hopefully give me good differentiation between levels of brightness in the daylight.
 
-Music from incompotech.com
 
